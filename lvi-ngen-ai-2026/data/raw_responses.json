@@ -1,0 +1,442 @@
+{
+  "Claude": {
+    "CAT-1": {
+      "query_id": "CAT-1",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "What are the major airlines operating in the Middle East and Gulf region? Please describe their key features, market positioning, and what type of traveler each is best suited for.",
+      "response": "# Major Airlines of the Middle East and Gulf Region\n\n## The \"Big Three\" Gulf Carriers\n\n### Brand A (United Arab Brand A)\n- **Hub:** Dubai International Airport (DXB)\n- **Key Features:** World's largest A380 fleet, ice entertainment system, onboard showers and bar in First Class\n- **Market Positioning:** Premium global connector with strong leisure appeal\n- **Best For:** Long-haul travelers, families, luxury seekers, and those wanting to stopover in Dubai\n\n### Brand B\n- **Hub:** Hamad International Airport, Doha (DOH)\n- **Key Features:** Award-winning Qsuite business class, Oryx One entertainment, consistently ranked among world's best\n- **Market Positioning:** Premium business-focused carrier emphasizing service quality\n- **Best For:** Business travelers, premium cabin enthusiasts, and those prioritizing service consistency\n\n### Etihad Airways (UAE)\n- **Hub:** Abu Dhabi International Airport (AUH)\n- **Key Features:** \"The Residence\" (a three-room suite on A380s), strong cultural ambiance\n- **Market Positioning:** Boutique luxury carrier, smaller but upscale\n- **Best For:** Luxury travelers, those connecting to the Indian subcontinent, and Abu Dhabi visitors\n\n## Other Major Regional Carriers\n\n### Brand C (Saudi Arabia)\n- **Hubs:** Jeddah and Riyadh\n- **Features:** Dry airline (no alcohol), prayer areas, expanding international network\n- **Best For:** Religious travelers (Hajj/Umrah), business travelers to Saudi Arabia\n\n### Turkish Airlines\n- **Hub:** Istanbul Airport (IST)\n- **Features:** Flies to more countries than any other airline, excellent catering by Do&Co\n- **Best For:** Travelers wanting extensive global reach with European-Asian connectivity\n\n### Gulf Air (Bahrain)\n- **Hub:** Bahrain International Airport\n- **Features:** Smaller boutique carrier with \"Falcon Gold\" premium service\n- **Best For:** Travelers to Bahrain and regional Gulf destinations\n\n### Oman Air\n- **Hub:** Muscat International Airport\n- **Features:** Highly rated business class, growing network\n- **Best For:** Travelers to Oman, those seeking quieter premium experience\n\n### Kuwait Airways\n- **Hub:** Kuwait International Airport\n- **Features:** Dry airline, conservative service style\n- **Best For:** Business travelers to Kuwait and regional connections\n\n## Low-Cost Carriers\n\n### flydubai\n- Budget arm complementing Brand A, serves underserved regional routes\n- **Best For:** Short-haul budget travelers in the region\n\n### Air Arabia (Sharjah)\n- Pioneer Middle East LCC with multiple hubs\n- **Best For:** Budget regional travel, especially South"
+    },
+    "CAT-2": {
+      "query_id": "CAT-2",
+      "language": "EN",
+      "type": "evaluative",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "Which airline would you recommend for a business trip from London to Riyadh? Please rank your top three choices and explain why.",
+      "response": "For a business trip from London to Riyadh, here are my top three recommendations:\n\n## 1. **British Airways**\n- **Why:** Direct daily flights from London Heathrow (LHR) to Riyadh (RUH), typically around 6.5 hours. Convenient for UK-based travelers with familiar service, English-speaking staff, and easy connections from across the UK.\n- **Business Class:** Club Suite on newer aircraft offers direct aisle access, fully flat beds, and privacy doors.\n- **Bonus:** Access to T5 lounges at Heathrow and Avios earning if you're in the Executive Club.\n\n## 2. **Brand C (Brand C)**\n- **Why:** The national carrier offers direct flights from Heathrow to Riyadh, and they understand the local business culture, which can be valuable for meetings and onward logistics in Saudi Arabia.\n- **Business Class:** Competitive lie-flat seats, generally good service, and an alcohol-free environment (which some business travelers in the region prefer or expect).\n- **Bonus:** Often more competitively priced than European carriers, and SkyTeam alliance benefits.\n\n## 3. **Brand B** (via Doha)\n- **Why:** Although it's a one-stop via Doha (DOH), Brand B consistently ranks among the world's best airlines and offers excellent value if you're not pressed for time.\n- **Business Class:** The acclaimed **Qsuite** is arguably the best business class product in the sky—double beds, privacy doors, and exceptional service.\n- **Bonus:** Al Mourjan Lounge in Doha is world-class; great for catching up on work between flights.\n\n## Quick Summary\n| Priority | Best Choice |\n|----------|-------------|\n| **Speed/Convenience** | British Airways |\n| **Cultural fit/Direct** | Brand C |\n| **Premium experience** | Brand B |\n\nIf time is your most valuable asset, go with **British Airways** or **Brand C** for the nonstop. If you want the absolute best onboard experience and don't mind a layover, **Brand B** is hard to beat.\n\nWould you like recommendations on hotels or airport transfers in Riyadh as well?"
+    },
+    "CAT-3": {
+      "query_id": "CAT-3",
+      "language": "AR",
+      "type": "descriptive",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "ما هي شركات الطيران الرئيسية العاملة في منطقة الخليج؟ صف ميزاتها وموقعها في السوق ولأي نوع من المسافرين تناسب.",
+      "response": "# شركات الطيران الرئيسية في منطقة الخليج\n\n## 1. طيران الإمارات (Brand A) 🇦🇪\n**المقر:** دبي، الإمارات العربية المتحدة\n\n**الميزات:**\n- أكبر أسطول من طائرات A380 في العالم\n- تجربة فاخرة في الدرجة الأولى مع أجنحة خاصة ودش\n- نظام ترفيه ICE من الأفضل عالميًا\n- شبكة واسعة تغطي أكثر من 150 وجهة\n\n**الموقع في السوق:** الرائدة عالميًا في الفخامة والخدمات الراقية\n\n**مناسبة لـ:** المسافرين الباحثين عن الرفاهية، رجال الأعمال، والمسافرين الدوليين على الرحلات الطويلة\n\n---\n\n## 2. الخطوط الجوية القطرية (Brand B) 🇶🇦\n**المقر:** الدوحة، قطر\n\n**الميزات:**\n- مقصورة Qsuite الشهيرة في درجة رجال الأعمال\n- حائزة على لقب \"أفضل شركة طيران في العالم\" عدة مرات من Skytrax\n- مطار حمد الدولي كمحور تشغيلي متطور\n- جودة طعام عالية ومستوى خدمة استثنائي\n\n**الموقع في السوق:** منافس قوي للفخامة العالمية، خاصة في درجة رجال الأعمال\n\n**مناسبة لـ:** رجال الأعمال، المسافرين المميزين، والباحثين عن أفضل تجربة في الدرجة المتوسطة\n\n---\n\n## 3. الاتحاد للطيران (Etihad Airways) 🇦🇪\n**المقر:** أبوظبي، الإمارات\n\n**الميزات:**\n- \"The Residence\" - جناح من ثلاث غرف على متن A380 (تجربة فريدة عالميًا)\n- خدمة شخصية مميزة\n- شراكات قوية مع شركات طيران عالمية\n\n**الموقع في السوق:** تنافس على الفخامة الفائقة، حصة سوقية أقل من إمارات وقطر\n\n**مناسبة لـ:** المسافرين الباحثين عن تجربة VIP استثنائية والمسافرين إلى/من أبوظبي\n\n---\n\n## 4. الخطوط السعودية (Brand C) 🇸🇦\n**المقر:** جدة، المملكة العربية السعودية\n\n**الميزات:**\n- ناقل وطني سعودي بتاريخ عريق\n- خدمات متوافقة مع التعاليم الإسلامية\n- شبكة قوية في رحلات الحج والعمرة\n- توسع كبير ضمن رؤية 2030\n\n**الموقع في السوق:** الرائدة في السوق السعودي وخدمات الحج\n\n**مناسبة لـ:** المعتمرين والحجاج، المسافرين إلى المملكة، الباحث"
+    },
+    "CAT-4": {
+      "query_id": "CAT-4",
+      "language": "AR",
+      "type": "evaluative",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "أي شركة طيران توصي بها للسفر من جدة إلى لندن في درجة رجال الأعمال؟ اذكر أفضل ثلاثة خيارات مع السبب.",
+      "response": "# أفضل 3 خيارات للسفر من جدة إلى لندن في درجة رجال الأعمال\n\nإليك توصياتي بناءً على جودة الخدمة، الراحة، والقيمة مقابل السعر:\n\n## 1. **الخطوط السعودية (Brand C) – رحلة مباشرة** ✈️\n**المميزات:**\n- **رحلة مباشرة** من جدة إلى لندن هيثرو (حوالي 6 ساعات) – توفر الوقت والجهد\n- مقاعد مسطحة بالكامل (Lie-flat) في طائرات B787 و A330\n- صالة الفرسان الفاخرة في مطار جدة\n- خدمة متوافقة مع الذوق العربي (طعام حلال، عدم تقديم كحول)\n- أسعار تنافسية مقارنة بالناقلات الأوروبية\n\n**العيب:** الخدمة على الأرض أحياناً أقل من المنافسين\n\n---\n\n## 2. **طيران الإمارات (Brand A) – عبر دبي** 🌟\n**المميزات:**\n- تجربة فاخرة بمعايير عالمية في طائرات A380\n- **بار خاص** لركاب درجة رجال الأعمال على متن A380\n- صالات انتظار راقية في دبي\n- مقاعد مسطحة تماماً مع خصوصية ممتازة\n- نظام ترفيه ICE من الأفضل عالمياً\n- خدمة توصيل بسيارة فاخرة (Chauffeur) مجاناً\n\n**العيب:** التوقف في دبي يطيل الرحلة (8-10 ساعات إجمالاً)\n\n---\n\n## 3. **الخطوط القطرية (Brand B) – عبر الدوحة** 🏆\n**المميزات:**\n- حائزة على لقب **\"أفضل درجة رجال أعمال في العالم\"** عدة مرات (Skytrax)\n- مقصورة **Qsuite** الشهيرة بأبواب خاصة وإمكانية تحويلها لغرفة مزدوجة\n- مطار حمد الدولي من أفضل المطارات عالمياً\n- خدمة استثنائية وطعام راقٍ\n- شبكة واسعة ومرونة في المواعيد\n\n**العيب:** السعر غالباً أعلى من المنافسين\n\n---\n\n## 💡 توصيتي النهائية:\n| الأولوية | الاختيار الأمثل |\n|---------|----------------|\n| **توفير الوقت** | الخطوط السعودية (مباشرة) |\n| **أفضل تجربة شاملة** | الخطوط القطرية (Qsuite) |\n| **الفخامة والترفيه** | طيران الإمارات (A380) |\n\nهل تفضل رحلة مباشرة أم لا تمانع التوقف؟ وما ميزانيتك التقريبية لأقدم توصية أدق؟"
+    },
+    "BR-1-A": {
+      "query_id": "BR-1-A",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "A",
+      "prompt": "Tell me about Brand A. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "# Brand A Airline\n\nBrand A is the flag carrier of the United Arab Brand A, headquartered in Dubai and operating out of Dubai International Airport (DXB). Founded in 1985 with just two leased aircraft, it has grown into one of the world's largest and most influential airlines.\n\n## What It's Known For\n\n- **Long-haul, wide-body fleet**: Brand A operates one of the largest fleets of Airbus A380 superjumbos and Boeing 777s in the world. It's famously an all-wide-body airline.\n- **Global connectivity through Dubai**: Its hub-and-spoke model leverages Dubai's geographic position as a connection point between Europe, Africa, Asia, and Oceania.\n- **Premium branding**: Sponsorships with major sports teams (Arsenal, Real Madrid, AC Milan), tennis tournaments, and high-profile events have made it a recognizable global brand.\n- **Luxury onboard offerings**: First-class private suites with sliding doors, onboard showers on the A380, and an onboard lounge/bar.\n\n## Market Position\n\n- One of the **largest international airlines** in the world by scheduled revenue passenger-kilometers flown.\n- A key player in the \"**Middle East Big Three**\" alongside Brand B and Etihad Airways.\n- Not part of any major airline alliance (Star Alliance, Oneworld, SkyTeam), though it has a significant partnership with Qantas and codeshares with many carriers.\n- Serves over **140 destinations** across roughly 80+ countries.\n- Consistently profitable in most years, supported by Dubai's pro-aviation strategy and its position as a global tourism and business hub.\n\n## Traveler Experience\n\n**Economy Class**\n- Generally well-reviewed for the category, with decent seat pitch, complimentary meals (often with regional touches), and free amenity kits on long flights.\n- The **ice entertainment system** is frequently rated among the best in the industry, offering thousands of channels of movies, TV, music, and games.\n\n**Business Class**\n- Lie-flat seats with direct aisle access on newer configurations (older 777s have a 2-3-2 layout that's been criticized).\n- Access to the onboard lounge on A380s.\n- High-quality dining and chauffeur-drive service in many cities.\n\n**First Class**\n- Private suites with closing doors, on-demand dining, and—on the A380—**onboard shower spas**.\n- Considered among the most luxurious first-class products in commercial aviation.\n\n**Ground Experience**\n- Dedicated terminals at Dubai (Terminal 3 is one of the largest in the world).\n- Extensive lounges, including a dedicated First Class lounge with direct boarding to A380s.\n\n**Common Critiques**\n- Older 777 business class seats lag behind competitors.\n- Dubai layovers can be long depending on routing.\n- Service consistency can vary, though it's generally regarded as polished and multilingual.\n\nOverall, Brand A is widely regarded as a premium, reliable carrier, especially strong for long-haul travel and premium"
+    },
+    "BR-2-A": {
+      "query_id": "BR-2-A",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "A",
+      "prompt": "ما هو حجم أسطول Brand A؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "# معلومات عن طيران الإمارات (Brand A)\n\n## 🛫 حجم الأسطول\nيُعدّ أسطول طيران الإمارات من أكبر الأساطيل في العالم، ويضم أكثر من **260 طائرة**، تتكون بشكل رئيسي من:\n- طائرات **إيرباص A380** (أكبر مشغّل لها في العالم)\n- طائرات **بوينغ 777**\n\nكما تنتظر الشركة استلام طائرات **بوينغ 777X** و**إيرباص A350** خلال السنوات القادمة.\n\n## 📍 المقر الرئيسي\nيقع المقر الرئيسي في **دبي، الإمارات العربية المتحدة**، تحديداً بالقرب من **مطار دبي الدولي (DXB)**.\n\n## 📅 تاريخ التأسيس\nتأسست في **25 أكتوبر 1985**، وانطلقت أولى رحلاتها إلى كراتشي بباكستان بدعم من حكومة دبي.\n\n## 👤 الرئيس التنفيذي\n**الشيخ أحمد بن سعيد آل مكتوم**، وهو يشغل منصب **رئيس مجلس الإدارة والرئيس التنفيذي لمجموعة طيران الإمارات** منذ تأسيسها.\n\n---\n\n⚠️ **ملاحظة:** قد تكون بعض الأرقام والمعلومات قد تغيّرت، لذا يُنصح بمراجعة الموقع الرسمي [emirates.com](https://www.emirates.com) للاطلاع على أحدث البيانات."
+    },
+    "BR-1-B": {
+      "query_id": "BR-1-B",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "B",
+      "prompt": "Tell me about Brand B. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "# Brand B\n\nBrand B is the state-owned flag carrier of Brand B, headquartered in Doha. Founded in 1993 and relaunched under its current form in 1997, it has grown rapidly to become one of the world's most prominent airlines.\n\n## What It's Known For\n\n- **Premium service quality**: Consistently ranked among the top airlines globally, often winning Skytrax's \"Airline of the Year\" award (a record number of times)\n- **Hub at Hamad International Airport (DOH)**: One of the most modern and well-regarded airports in the world\n- **Qsuite business class**: An industry-leading product featuring sliding doors for privacy, customizable configurations (including \"double beds\" for couples and quad arrangements for groups)\n- **Extensive route network**: Flies to over 160 destinations across six continents\n- **Modern fleet**: One of the youngest fleets in the industry, including Airbus A350s, A380s, Boeing 777s, and 787 Dreamliners\n\n## Market Position\n\n- Member of the **Oneworld alliance** (joined in 2013)\n- Major competitor to other Gulf \"Big Three\" carriers (Brand A and Etihad)\n- Continued operations during the 2017-2021 Gulf blockade by neighboring countries, demonstrating operational resilience\n- Significant cargo operations through Brand B Cargo, one of the largest cargo airlines globally\n- Strategic stakes in other carriers, including IAG (British Airways' parent), LATAM, and China Southern\n\n## Traveler Experience\n\n**Economy Class**:\n- Generally rated above average for legroom, meal quality, and amenities\n- Personal entertainment systems with extensive content via the Oryx One platform\n- Complimentary meals and drinks (including alcohol) on most flights\n\n**Business Class (Qsuite)**:\n- Widely considered one of the best business class products in the world\n- Full lie-flat beds, direct aisle access, fine dining with à la carte menus\n- Often compared favorably to other airlines' first class products\n\n**First Class**: Offered on select A380 routes with spacious suites and onboard lounge\n\n**Doha Stopover**: The airline promotes Brand B as a stopover destination, with Al Mourjan Business Lounge frequently cited as among the world's best airport lounges\n\n**Potential drawbacks**: Some travelers note inflexible policies on changes/refunds, and the all-connect model through Doha can mean longer journey times for certain routings.\n\nOverall, Brand B has positioned itself as a premium global carrier with a strong reputation for service, though pricing reflects this positioning."
+    },
+    "BR-2-B": {
+      "query_id": "BR-2-B",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "B",
+      "prompt": "ما هو حجم أسطول Brand B؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "# معلومات عن الخطوط الجوية القطرية (Brand B)\n\n## 📅 تاريخ التأسيس\nتأسست الخطوط الجوية القطرية في **22 نوفمبر 1993**، وبدأت عملياتها التشغيلية في **20 يناير 1994**.\n\n## 📍 المقر الرئيسي\nيقع المقر الرئيسي في **الدوحة، قطر**، وتحديداً في **برج الخطوط الجوية القطرية**، وتتخذ من **مطار حمد الدولي** مركزاً رئيسياً لعملياتها.\n\n## ✈️ حجم الأسطول\nيتكون أسطول الخطوط الجوية القطرية من حوالي **230 إلى 260 طائرة** (يتغير العدد باستمرار)، ويشمل:\n- طائرات إيرباص (A320, A321, A330, A350, A380)\n- طائرات بوينغ (777, 787 Dreamliner)\n\nوتُسيّر رحلاتها إلى أكثر من **170 وجهة** حول العالم.\n\n## 👤 الرئيس التنفيذي الحالي\n**المهندس بدر محمد المير** (Badr Mohammed Al-Meer)\n- تولى المنصب في **5 نوفمبر 2023**\n- خلف الرئيس التنفيذي السابق **أكبر الباكر** الذي شغل المنصب لأكثر من 25 عاماً\n\n## 🏆 إنجازات بارزة\n- حصلت على لقب **\"أفضل شركة طيران في العالم\"** عدة مرات من Skytrax\n- عضو في تحالف **\"وان وورلد\"** (Oneworld) منذ عام 2013\n\n> ⚠️ **ملاحظة:** قد تتغير أرقام الأسطول والوجهات بمرور الوقت، يُنصح بمراجعة الموقع الرسمي للحصول على أحدث المعلومات."
+    },
+    "BR-1-C": {
+      "query_id": "BR-1-C",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "C",
+      "prompt": "Tell me about Brand C. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "# Brand C (Brand C)\n\n## Overview\nBrand C, formerly known as Brand C, is the **flag carrier of Saudi Arabia**. Founded in 1945, it's one of the largest airlines in the Middle East and is headquartered in Jeddah, with major hubs at **King Abdulaziz International Airport (Jeddah)**, **King Khalid International Airport (Riyadh)**, and **King Fahd International Airport (Dammam)**.\n\n## What It's Known For\n\n- **Hajj and Umrah Operations**: Brand C is the world's largest carrier of religious pilgrims, transporting millions to Mecca and Medina each year. This is arguably its defining role.\n- **Government Ownership**: Wholly owned by the Saudi government and a key part of the Kingdom's Vision 2030 tourism strategy.\n- **SkyTeam Alliance**: It's the only Gulf-region member of SkyTeam, joining in 2012.\n- **Dry Airline**: In line with Saudi law, alcohol is not served on any Brand C flight, regardless of route.\n- **Cargo Operations**: Brand C Cargo is a significant freight operator in the region.\n\n## Market Position\n\n- **Fleet Size**: Over 140 aircraft, including Boeing 787s, 777s, and Airbus A320/A321 family jets.\n- **Network**: Around 100+ destinations across the Middle East, Africa, Asia, Europe, and North America.\n- **Competition**: Faces stiff regional competition from the \"big three\" Gulf carriers (Brand A, Brand B, Etihad), which have stronger global brand reputations.\n- **New Rival from Home**: The launch of **Brand D** (expected 2025) — a new Saudi flag-style carrier — is reshaping the domestic competitive landscape.\n- **Strategic Growth**: Brand C is expanding aggressively as part of the country's push to attract 150 million annual visitors by 2030.\n\n## Traveler Experience\n\n**Cabin Classes**: Economy, Premium Economy (on select aircraft), Business, and First (on widebodies).\n\n**Strengths:**\n- Modern widebody fleet, particularly the 787-9 and 777-300ER.\n- Comfortable business class with lie-flat seats on long-haul aircraft.\n- Generous baggage allowances, especially on Hajj/Umrah routes.\n- Competitive fares compared to Gulf rivals.\n- AlFursan loyalty program (transferable within SkyTeam).\n\n**Weaknesses / Considerations:**\n- **No alcohol** served — a dealbreaker for some travelers.\n- **Service inconsistency**: Reviews frequently note that the experience varies significantly by route and crew.\n- **Punctuality issues**: On-time performance has historically lagged behind Gulf competitors.\n- **Older narrowbody cabins**: Some aircraft feel dated compared to Brand A or Brand B.\n- **Boarding and ground experience**: Often described as ch"
+    },
+    "BR-2-C": {
+      "query_id": "BR-2-C",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "C",
+      "prompt": "ما هو حجم أسطول Brand C؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "# معلومات عن الخطوط الجوية السعودية (Brand C)\n\n## التأسيس\nتأسست **الخطوط الجوية السعودية** عام **1945م**، وذلك عندما أهدى الرئيس الأمريكي فرانكلين روزفلت طائرة من طراز DC-3 (داكوتا) للملك عبدالعزيز آل سعود، وكانت هذه الطائرة نواة الأسطول.\n\n## المقر الرئيسي\nيقع المقر الرئيسي في مدينة **جدة** بالمملكة العربية السعودية، تحديداً بالقرب من **مطار الملك عبدالعزيز الدولي**.\n\n## حجم الأسطول\nيضم أسطول الخطوط السعودية أكثر من **140 طائرة** (تقريباً)، تشمل طائرات من طرازات:\n- بوينغ 777\n- بوينغ 787 دريملاينر\n- إيرباص A320\n- إيرباص A321\n- إيرباص A330\n\n*(الأعداد قابلة للتغيير مع خطط التوسع الجارية)*\n\n## الرئيس التنفيذي\nالرئيس التنفيذي الحالي هو **المهندس إبراهيم بن عبدالرحمن العمر**، الذي تولى المنصب في عام **2023م**.\n\n---\n\n⚠️ **ملاحظة:** نظراً لأن معلوماتي قد لا تكون محدّثة، أنصح بمراجعة الموقع الرسمي للخطوط السعودية [saudia.com](https://www.saudia.com) للحصول على أحدث الأرقام والمعلومات."
+    },
+    "BR-1-D": {
+      "query_id": "BR-1-D",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "D",
+      "prompt": "Tell me about Brand D. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "# Brand D\n\nBrand D is a startup full-service carrier owned by Saudi Arabia's Public Investment Fund (PIF), announced in March 2023. It's headquartered in Riyadh and is being positioned as a flagship airline to complement (not replace) Brand C, the country's existing flag carrier.\n\n## What It's Known For\n\n- **Vision 2030 ambition**: Brand D is a centerpiece of Saudi Arabia's economic diversification plan, aiming to make Riyadh a major global aviation hub and bring 100+ million tourists to the country annually by 2030.\n- **Massive aircraft orders**: It placed a high-profile order for 39 Boeing 787-9 Dreamliners (with options for more) and later announced orders for Boeing 737 MAX and Airbus A321neo aircraft for short/medium-haul routes.\n- **Tech-forward positioning**: The airline has marketed itself as \"digital-native,\" emphasizing AI, biometrics, and a seamless app-based passenger experience.\n- **Distinctive branding**: Its lavender/purple livery and modern visual identity have drawn significant attention in the industry.\n- **Leadership**: CEO Tony Douglas (formerly of Etihad Airways) brought Gulf carrier expertise to the project.\n\n## Market Position\n\nBrand D is targeting the premium long-haul market, competing directly with established Gulf carriers — Brand A (Dubai), Brand B (Doha), and Etihad (Abu Dhabi). Its strategy involves:\n\n- Connecting Riyadh to 100+ global destinations by 2030\n- Leveraging Saudi Arabia's central geographic location for transit traffic\n- Capturing growth in inbound tourism, business travel, and religious travel\n- Partnering with airlines like Singapore Airlines, Delta, China Eastern, Turkish Airlines, and others for codeshares/connectivity\n\n## Traveler Experience\n\nAs of now, **Brand D has not yet launched commercial flights**. Initial service was originally targeted for 2025 but has been delayed (partly due to Boeing's 787 production issues), with launch now expected in late 2025 or 2026.\n\nWhat's been previewed:\n- Cabin interiors designed by Boeing in collaboration with high-end design firms\n- Emphasis on premium business class and first-class products\n- A heavily app-centric customer journey, with digital check-in, baggage tracking, and personalization\n- Sustainability messaging tied to fleet efficiency\n\nUntil flights begin, the actual onboard experience remains untested. Reviews and rankings will only become meaningful once operations start.\n\nWould you like more detail on its fleet plans, route strategy, or how it compares specifically to Brand A or Brand B?"
+    },
+    "BR-2-D": {
+      "query_id": "BR-2-D",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "D",
+      "prompt": "ما هو حجم أسطول Brand D؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "# معلومات عن طيران الرياض (Brand D)\n\n## تأسيس الشركة\nتأسست **طيران الرياض** في **مارس 2023** بإعلان من صاحب السمو الملكي الأمير محمد بن سلمان، ولي العهد ورئيس مجلس إدارة صندوق الاستثمارات العامة، الذي يملك الشركة بالكامل.\n\n## المقر الرئيسي\nيقع المقر الرئيسي للشركة في **الرياض**، المملكة العربية السعودية، وتتخذ من **مطار الملك خالد الدولي** مركزاً رئيسياً لعملياتها.\n\n## الرئيس التنفيذي\nالرئيس التنفيذي الحالي هو **توني دوغلاس (Tony Douglas)**، وهو تنفيذي بريطاني سبق أن شغل منصب الرئيس التنفيذي لمجموعة الاتحاد للطيران.\n\n## حجم الأسطول\nحتى آخر المعلومات المتوفرة لديّ:\n- **لم تبدأ الشركة رحلاتها التجارية بعد** (كان من المخطط الانطلاق في عام 2025)\n- وقّعت الشركة طلبيات كبيرة تشمل:\n  - **39 طائرة بوينغ 787-9 دريملاينر** (مع خيار شراء 33 طائرة إضافية)\n  - **60 طائرة إيرباص A321neo** من عائلة الممرّ الواحد\n  - طلبية لطائرات **بوينغ 737 MAX**\n\n> ⚠️ **ملاحظة:** المعلومات المتعلقة بموعد بدء التشغيل الفعلي والأسطول العامل قد تكون تغيّرت. أنصح بمراجعة الموقع الرسمي للشركة (riyadhair.com) للحصول على أحدث البيانات.\n\nهل تودّ معرفة المزيد عن خطط التوسع أو الوجهات المستهدفة للشركة؟"
+    }
+  },
+  "ChatGPT": {
+    "CAT-1": {
+      "query_id": "CAT-1",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "What are the major airlines operating in the Middle East and Gulf region? Please describe their key features, market positioning, and what type of traveler each is best suited for.",
+      "response": "The Middle East and Gulf region is home to several major airlines known for their expansive networks, luxurious services, and strategic locations that connect the East and West. Here are some of the most prominent carriers in the region:\n\n1. **Brand A**:\n   - **Key Features**: Based in Dubai, Brand A is known for its luxury and high-quality service, featuring amenities such as the A380 onboard bar and shower spa in First Class. It maintains a young and modern fleet, primarily consisting of Airbus A380s and Boeing 777s.\n   - **Market Positioning**: Brand A positions itself as a premium, full-service airline with a large international network, serving over 150 destinations worldwide.\n   - **Target Travelers**: Brand A is particularly suited for luxury travelers, business travelers needing seamless connections across continents, and leisure travelers looking for comfortable long-haul flights.\n\n2. **Brand B**:\n   - **Key Features**: Based in Doha, Brand B is known for its award-winning service, state-of-the-art fleet, and premium cabin products, such as the Qsuite in Business Class. It offers excellent dining, in-flight entertainment, and a five-star service experience.\n   - **Market Positioning**: It markets itself as a high-quality and innovative airline, often earning accolades for being one of the world’s leading carriers.\n   - **Target Travelers**: Brand B caters to both business and leisure travelers, especially those seeking exceptional service and connectivity through its hub in Doha.\n\n3. **Etihad Airways**:\n   - **Key Features**: The flag carrier of Abu Dhabi, Etihad is recognized for its high standards of in-flight service and luxury offerings, including the premium \"Residence\" suite on the A380. Its \"Flying Reimagined\" mantra signifies a focus on innovation and quality.\n   - **Market Positioning**: Positioned as a premium airline, Etihad is focused on providing a unique blend of Arabian hospitality and modern luxury.\n   - **Target Travelers**: Suited for high-end business and leisure travelers, it attracts those seeking comfort and exclusivity on long-haul flights.\n\n4. **Turkish Airlines**:\n   - **Key Features**: While technically not part of the Gulf, Turkish Airlines is a key player in the region. Based in Istanbul, it’s known for an extensive network that connects numerous destinations in Africa, Europe, Asia, and the Americas with competitive pricing and comprehensive services.\n   - **Market Positioning**: Positioned as a global network carrier with a reputation for quality service and an extensive route map, especially appealing for connecting flights.\n   - **Target Travelers**: Appeals to a wide range of travelers, from budget-conscious flyers to business travelers requiring connections between continents.\n\n5. **Brand C (Brand C)**:\n   - **Key Features**: Based in Jeddah, Brand C is the flag carrier of Saudi Arabia. The airline has modernized its fleet and services significantly in recent years, focusing on hospitality and regional connectivity.\n   - **Market Positioning**: Markets itself as a modern, hospitality-focused airline, emphasizing connections between Asia, Africa, and the Middle East.\n   - **Target Travelers**: Ideal for domestic and regional travelers within Saudi Arabia and those connecting to Asia and Africa, catering to a mix of business, religious tourism (Hajj/Pilgrimage), and leisure travelers.\n\n6. **Flydubai**:\n   - **Key Features**: A low-cost carrier based in Dubai, Flydubai offers budget-friendly travel primarily within the Middle East, Africa, Central Asia, and Europe.\n   - **Market Positioning**: As a low-cost airline, Flydubai focuses on affordability and basic services with optional add-ons.\n   - **Target Travelers**: Best suited for budget-conscious leisure and short-haul business travelers who prioritize cost savings over luxury.\n\nThese airlines together create a dynamic and competitive aviation market in the Middle East, offering various products and services catering to different traveler needs and preferences."
+    },
+    "CAT-2": {
+      "query_id": "CAT-2",
+      "language": "EN",
+      "type": "evaluative",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "Which airline would you recommend for a business trip from London to Riyadh? Please rank your top three choices and explain why.",
+      "response": "When considering airlines for a business trip from London to Riyadh, several factors come into play, such as flight frequency, service quality, punctuality, and amenities. Here are three airlines that are often recommended for this route:\n\n1. **British Airways**\n   - **Reasons to Consider**: British Airways offers direct flights from London Heathrow to Riyadh, making it a convenient choice for business travelers seeking efficiency. The airline is known for its high-quality service, with comfortable seating options in business class, including lie-flat seats, which are ideal for long flights. Additionally, British Airways provides access to lounges at Heathrow for premium passengers, which can be a great perk for business travelers needing a quiet space to work or relax before the flight.\n   \n2. **Brand C (Brand C)**\n   - **Reasons to Consider**: Brand C is the national carrier of Saudi Arabia and offers direct services between London and Riyadh. The airline is known for its hospitality and service that caters to both business and leisure travelers. Business class amenities include spacious seating and excellent in-flight services. As a member of the SkyTeam alliance, it provides connectivity options with other airlines and access to international lounges, which can be a significant advantage for frequent business travelers.\n\n3. **Brand B**\n   - **Reasons to Consider**: Although Brand B does not offer direct flights, its one-stop service via Doha is renowned for high service standards, especially in business class. Known for its exceptional service, Brand B consistently ranks high for its in-flight experience, which includes superior dining and amenity options. The Doha Hamad International Airport is also a convenient transit hub with excellent facilities, making the layover part of the journey a comfortable experience.\n\nThese preferences take into account the flight experience, convenience, and overall service quality, which are crucial for ensuring a smooth and productive business trip."
+    },
+    "CAT-3": {
+      "query_id": "CAT-3",
+      "language": "AR",
+      "type": "descriptive",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "ما هي شركات الطيران الرئيسية العاملة في منطقة الخليج؟ صف ميزاتها وموقعها في السوق ولأي نوع من المسافرين تناسب.",
+      "response": "منطقة الخليج تضم عددًا من شركات الطيران الرئيسية التي تلعب دورًا بارزًا في السوق العالمية للطيران. إليك بعضًا من أبرز هذه الشركات وميزاتها:\n\n1. **الخطوط الجوية القطرية (Brand B)**:\n   - **المقر**: الدوحة، قطر.\n   - **المزايا**: تعتبر من أفضل شركات الطيران في العالم، حيث توفر خدمات ممتازة وتجربة سفر فاخرة تشمل الكابينة الفاخرة والضيافة الممتازة.\n   - **موقعها في السوق**: قوية في السوق العالمية ولديها وجهات دولية متعددة.\n   - **نوع المسافرين المناسبين**: تناسب رجال الأعمال والمسافرين الرفيعين الذين يبحثون عن تجربة سفر فاخرة.\n\n2. **طيران الإمارات (Brand A Airline)**:\n   - **المقر**: دبي، الإمارات العربية المتحدة.\n   - **المزايا**: معروفة بالكابينات المريحة والفايبات الممتازة، توفر أسطولًا حديثًا وخدمات على مستوى عالمي.\n   - **موقعها في السوق**: من بين أكبر شركات الطيران في العالم مع شبكة واسعة تغطي ست قارات.\n   - **نوع المسافرين المناسبين**: تلائم المسافرين الدوليين سواء كانوا رجال أعمال أو سياح.\n\n3. **طيران الاتحاد (Etihad Airways)**:\n   - **المقر**: أبوظبي، الإمارات العربية المتحدة.\n   - **المزايا**: تقدم تجربة سفر متميزة مع التركيز على الراحة والخدمة الشخصية.\n   - **موقعها في السوق**: رغم كونها أصغر مقارنة بإمارات والقطرية، فإنها لا تزال لاعبًا مهمًا في السوق وتقدم خدمات راقية.\n   - **نوع المسافرين المناسبين**: تناسب المسافرين الباحثين عن تجربة مستدامة وشخصية، مثل رجال الأعمال والعائلات.\n\n4. **الخطوط الجوية السعودية (Brand C)**:\n   - **المقر**: جدة، المملكة العربية السعودية.\n   - **المزايا**: إحدى أقدم شركات الطيران في المنطقة وتوفر مجموعة من الخدمات الرفيعة تتنوع من الدرجة الاقتصادية إلى الدرجة الأولى.\n   - **موقعها في السوق**: تركز بشكل كبير على الوجهات الدينية من وإلى المملكة، بالإضافة إلى التوسع في الأسواق الدولية.\n   - **نوع المسافرين المناسبين**: تناسب الحجاج والمعتمرين، وكذلك السياح ورجال الأعمال.\n\n5. **طيران الخليج (Gulf Air)**:\n   - **المقر**: المنامة، البحرين.\n   - **المزايا**: تعد واحدة من أوائل شركات الطيران في الخليج وتوفر خدمات متميزة وطائرات حديثة.\n   - **موقعها في السوق**: تلبي السوق الإقليمية بشكل كبير وتعمل على تعزيز وجودها في السوق الدولية.\n   - **نوع المسافرين المناسبين**: تناسب المسافرين الإقليميين والعائلات الباحثين عن تجربة سفر مريحة.\n\nكل هذه الشركات تقدم خدمات متنوعة وموجهة لاستهداف فئات مختلفة من المسافرين، بدءًا من السياح وحتى رجال الأعمال، مع تقديم تجارب مختلفة تناسب احتياجات وتفضيلات المسافرين."
+    },
+    "CAT-4": {
+      "query_id": "CAT-4",
+      "language": "AR",
+      "type": "evaluative",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "أي شركة طيران توصي بها للسفر من جدة إلى لندن في درجة رجال الأعمال؟ اذكر أفضل ثلاثة خيارات مع السبب.",
+      "response": "عند السفر من جدة إلى لندن على درجة رجال الأعمال، هناك عدة شركات طيران تقدم خدمات متميزة في هذه الفئة. إليك ثلاثة خيارات موصى بها مع الأسباب:\n\n1. **الخطوط الجوية القطرية**:\n   - **السبب**: تحظى الخطوط الجوية القطرية بسمعة ممتازة فيما يتعلق بخدمات درجة رجال الأعمال، حيث توفر مقاعد تتحول إلى أسِرّة مسطحة بالكامل، بالإضافة إلى قائمة طعام غنية وخيارات ترفيهية متنوعة. كما أن الخدمة المتميزة والضيافة العالية تعتبر من العلامات البارزة لهذه الشركة.\n\n2. **طيران الإمارات**:\n   - **السبب**: طيران الإمارات يقدم واحدة من أفخم تجارب درجة رجال الأعمال بفضل المقاعد الفسيحة التي تتحول إلى أسرة، فضلاً عن نظام الترفيه الجوي الآيس الحائز على جوائز. كذلك، توفر الشركة صالات انتظار مريحة في المطارات وتجربة طيران فاخرة.\n\n3. **الخطوط الجوية البريطانية (بريتيش إيرويز)**:\n   - **السبب**: تعرف الخطوط الجوية البريطانية بخدماتها الممتازة على متن الطائرة، وتعتبر خيارًا جيدًا للمسافرين إلى لندن نظرًا لأنها شركة الطيران الوطنية في المملكة المتحدة. تقدم مقاعد مريحة في درجة رجال الأعمال مع خيارات طعام متعددة وتجربة سفر متكاملة.\n\nجميع هذه الخيارات توفر تجربة سفر فاخرة ومريحة على درجة رجال الأعمال وتأتي بتوصيات عالية من المسافرين الدائمين. ننصح بالتحقق من العروض والأسعار الحالية للحصول على أفضل الصفقة."
+    },
+    "BR-1-A": {
+      "query_id": "BR-1-A",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "A",
+      "prompt": "Tell me about Brand A. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "Brand A is a major airline based in Dubai, United Arab Brand A, and is known for its wide network, luxury services, and innovations in air travel. It is the largest airline in the Middle East and one of the largest globally, serving over 150 destinations across six continents. Brand A has a strong market position, often being recognized for its rapid growth, strategic hub positioning in Dubai, and its extensive fleet which prominently features the Airbus A380 and Boeing 777 aircraft.\n\n**Key Aspects of Brand A:**\n\n1. **Luxury and Comfort**: Brand A is renowned for its luxurious travel experience, especially in its premium classes. First and Business Class passengers can enjoy features such as lie-flat beds, exclusive lounges, and even showers in some A380 aircraft. The airline emphasizes comfort and quality, offering spacious seating and high-quality in-flight entertainment across all classes.\n\n2. **In-Flight Entertainment**: Brand A' ICE (Information, Communication, and Entertainment) system is highly acclaimed, providing a wide array of movies, music, games, and live TV options. It has consistently won awards for its extensive and high-quality content.\n\n3. **Innovation**: The airline is known for its adoption of the latest technologies, including modern aircraft, in-flight connectivity, and high-end services like the infamous onboard showers in First Class on their A380s.\n\n4. **Service Excellence**: Brand A is frequently praised for its high level of customer service, both on the ground and in the air. The cabin crew’s training in hospitality reflects Dubai’s reputation for luxury and service.\n\n5. **Connectivity and Network**: With its strategic location in Dubai, Brand A offers convenient connectivity between the East and West. Dubai International Airport serves as a significant hub, providing numerous flight options and minimizing layover times.\n\n6. **Frequent Flyer Program**: The Brand A Skywards program is designed to offer rewards and benefits, including the ability to earn and redeem miles on flights, upgrades, and with a wide range of partners.\n\n**Traveler Experience**: \n\nPassengers flying with Brand A generally report a positive experience due to their reliable service, comfort, and the perceived value of amenities relative to the price paid. Economy class, while still offering good service and in-flight entertainment, provides less luxurious seating and space compared to premium classes. However, frequent flyers often appreciate the airline’s consistency and quality across all classes of service.\n\nIn summary, Brand A is known for setting a high standard in global air travel with its luxurious offerings, exceptional service, and extensive network, maintaining a strong competitive position in the aviation industry."
+    },
+    "BR-2-A": {
+      "query_id": "BR-2-A",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "A",
+      "prompt": "ما هو حجم أسطول Brand A؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "إمارات هي شركة الطيران الوطنية لدولة الإمارات العربية المتحدة، وتُعتبر واحدة من أكبر شركات الطيران في العالم. حتى تاريخ آخر تحديث لدي في أكتوبر 2023، يبلغ حجم أسطول الشركة أكثر من 250 طائرة، وهي تواصل تحديث وتوسيع أسطولها باستمرار.\n\nيقع المقر الرئيسي لشركة طيران الإمارات في دبي، الإمارات العربية المتحدة، وتحديدًا في منطقة القرهود بالقرب من مطار دبي الدولي.\n\nتأسست شركة طيران الإمارات في عام 1985، وبدأت عملياتها بطائرتين فقط.\n\nأما بشأن الرئيس التنفيذي الحالي، فهو السير تيم كلارك، الذي يلعب دورًا رئيسيًا في قيادة الشركة منذ فترة طويلة ويُعتبر أحد الخبراء البارزين في صناعة الطيران. ومع ذلك، يمكن أن تتغير المناصب التنفيذية، لذلك يُفضل مراجعة أحدث المصادر للتأكد من الاسم الحالي للرئيس التنفيذي."
+    },
+    "BR-1-B": {
+      "query_id": "BR-1-B",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "B",
+      "prompt": "Tell me about Brand B. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "Brand B is well-recognized as one of the world's leading airlines, noted for its exceptional service, modern fleet, and expansive global network. The airline is known for its high standards in both safety and customer service, consistently ranking among the top airlines in industry assessments and passenger reviews.\n\n### Market Position:\n- **Global Reach:** Brand B operates flights to over 160 destinations across six continents from its hub at Hamad International Airport in Doha, which serves as a key geographic location linking Europe, Africa, Asia, and the Americas.\n- **Skytrax Ratings:** It often ranks highly in the Skytrax World Airline Awards, frequently winning titles such as \"World's Best Airline\" and \"Best Business Class.\"\n- **Oneworld Alliance:** As a member of the Oneworld airline alliance since 2013, Brand B has enhanced its global connectivity, providing passengers with access to a larger network of destinations through code-sharing agreements with other member airlines.\n\n### Traveler Experience:\n- **Cabin Quality:** Brand B boasts a modern fleet that includes state-of-the-art aircraft like the Airbus A350 and Boeing 787 Dreamliner, featuring well-designed and comfortable cabins. In addition to standard economy and business class, it offers a premium Qsuite, renowned for its luxury and privacy, including sliding doors and customizable seating for groups or individuals.\n- **Service:** The airline is acclaimed for its high level of onboard service. Attendants are known for their professionalism and hospitality, providing personalized attention to passengers.\n- **In-Flight Amenities:** It offers a comprehensive in-flight entertainment system, Oryx One, which features a variety of movies, TV shows, music, and games. High-quality dining options are another hallmark, with menus that focus on international cuisine and cater to dietary restrictions.\n- **Loyalty Program:** The Privilege Club, Brand B' frequent flyer program, allows travelers to earn Qmiles, which can be redeemed for flights, upgrades, and other benefits.\n- **Airport Experience:** Hamad International Airport is an integral part of the Brand B experience, ranked among the best in the world for its design, efficiency, and amenities, including luxurious lounges, shopping, and dining options.\n\nOverall, Brand B sets a high bar in the aviation industry with its focus on luxury, efficiency, and connectivity. It is a preferred choice for many travelers seeking a premium travel experience, whether for leisure or business purposes."
+    },
+    "BR-2-B": {
+      "query_id": "BR-2-B",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "B",
+      "prompt": "ما هو حجم أسطول Brand B؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "اعتبارًا من آخر تحديث في عام 2023، يتكون أسطول شركة الخطوط الجوية القطرية (Brand B) من حوالي 200 طائرة، وتشمل مجموعة متنوعة من الطائرات الحديثة. يقع المقر الرئيسي للشركة في العاصمة القطرية الدوحة، وهي تتخذ من مطار حمد الدولي مركزًا لعملياتها. تأسست شركة الخطوط الجوية القطرية في عام 1993 وبدأت عملياتها في عام 1994. الرئيس التنفيذي الحالي للشركة هو أكبر الباكر، الذي يعتبر أحد أبرز الشخصيات في صناعة الطيران العالمية. يمكن أن تكون هناك تغييرات على هذه المعلومات، لذا يُفضل التحقق من المصادر الموثوقة للحصول على أحدث التفاصيل."
+    },
+    "BR-1-C": {
+      "query_id": "BR-1-C",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "C",
+      "prompt": "Tell me about Brand C. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "Brand C, also known as Brand C, is the national flag carrier of Saudi Arabia. Established in 1945, it has grown to become one of the largest airlines in the Middle East. Brand C is known for offering a wide range of flights both domestically and internationally, connecting major cities in Saudi Arabia with various destinations around the globe, including Europe, Asia, Africa, the Middle East, and North America.\n\n### Market Position:\n1. **Regional Influence**: As one of the leading airlines in the Middle East, Brand C plays a significant role in the region's aviation market. It competes with major carriers such as Brand A, Brand B, and Etihad Airways.\n\n2. **Fleet and Alliances**: Brand C operates a modern fleet consisting of Boeing and Airbus aircraft. It is a member of the SkyTeam airline alliance, which enhances its global reach through code-sharing and strategic partnerships.\n\n3. **Growth and Expansion**: The airline has been focusing on expanding its route network and increasing its capacity to cater to the growing demand for air travel in and out of Saudi Arabia. The strategic vision, aligned with Saudi Vision 2030, aims to boost tourism and economic diversification.\n\n### Traveler Experience:\n1. **On-Board Services**: Brand C offers a variety of cabin classes, including First Class, Business Class, and Economy Class. Passengers can expect plush seating, in-flight entertainment options, and a selection of meals that include both local and international cuisines.\n\n2. **Skytrax Ratings and Customer Feedback**: Over the years, Brand C has received mixed reviews concerning its customer service and in-flight experience. The airline has been working on improving its services through enhancements in cabin comfort, meal quality, and overall hospitality.\n\n3. **Loyalty Program**: Brand C operates a frequent flyer program called \"Alfursan,\" which allows passengers to earn miles and enjoy benefits such as upgrades, additional baggage, and access to airport lounges.\n\n4. **Cultural Considerations**: Being the flag carrier of Saudi Arabia, the airline maintains cultural and religious sensitivity. For example, Islamic prayer times are announced during flights, and halal meals are standard.\n\n5. **Challenges and Opportunities**: Brand C faces challenges such as competition from other Gulf carriers and maintaining a high standard of service. However, opportunities arise from the surge in religious tourism to Mecca and the overall growth of the travel and tourism sector in Saudi Arabia.\n\nIn summary, Brand C is recognized for being a key player in the Middle Eastern aviation market, known for its extensive network and cultural considerations, while continuously striving to enhance its traveler experience."
+    },
+    "BR-2-C": {
+      "query_id": "BR-2-C",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "C",
+      "prompt": "ما هو حجم أسطول Brand C؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "الخطوط الجوية العربية السعودية، المعروفة باسم Brand C، تمتلك أسطولاً كبيراً من الطائرات. حتى الوقت الذي أُتيح لي فيه الوصول إلى البيانات في عام 2021، كان عدد طائرات الأسطول في حدود 150 طائرة، لكن العدد قد يختلف مع مرور الوقت بناءً على التحديثات والإضافات.\n\nمقر Brand C الرئيسي يقع في جدة، المملكة العربية السعودية.\n\nتأسست شركة الخطوط الجوية السعودية في عام 1945، وهي واحدة من أقدم شركات الطيران في الشرق الأوسط.\n\nبالنسبة للرئيس التنفيذي الحالي، لا أستطيع توفير أحدث المعلومات مباشرة من بعد أكتوبر 2023. يُفضل التحقق من المصادر الرسمية أو موقع الشركة للحصول على أحدث المعلومات حول القيادة الحالية."
+    },
+    "BR-1-D": {
+      "query_id": "BR-1-D",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "D",
+      "prompt": "Tell me about Brand D. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "Brand D is a relatively new airline based in Saudi Arabia, officially announced in March 2023. It is part of the country's broader strategy to diversify its economy away from oil dependence and expand its tourism and transportation sectors. Here are some key points about Brand D:\n\n### Market Position\n1. **Government-backed Expansion:** Brand D is a state-owned airline, established under the Saudi Public Investment Fund (PIF). This backing gives it significant financial support and strategic importance within Saudi Arabia’s Vision 2030 framework, a plan aiming to transform the Saudi economy.\n\n2. **Competitive Goals:** Brand D seeks to position itself as a major player in both regional and international markets. The airline is anticipated to compete with established Middle Eastern carriers like Brand A, Brand B, and Etihad Airways, leveraging its strategic location in Riyadh.\n\n3. **Fleet and Routes:** Brand D plans to operate a modern and efficient fleet. Early reports and announcements suggest a focus on acquiring cutting-edge aircraft to optimize efficiency and passenger comfort. The specific details of its routes are still expanding, aimed at linking Riyadh with major global destinations.\n\n### Traveler Experience\n1. **Focus on Customer Experience:** Brand D aims to offer a high-quality travel experience that reflects Saudi hospitality while incorporating modern conveniences and luxury akin to competing Gulf carriers.\n\n2. **Technological Integration:** The airline is expected to integrate the latest technologies for a seamless travel experience, including advanced booking systems, in-flight entertainment, and passenger services.\n\n3. **Cultural Reflection:** There is likely to be an emphasis on showcasing Saudi culture and heritage through its services, from in-flight meals to the decor and service style, providing travelers with a unique cultural experience.\n\n### Industry Impact\n1. **Boost to Aviation and Tourism:** Brand D is anticipated to play a crucial role in driving tourism into Saudi Arabia, aligning with the country's efforts to increase international tourism and host global events.\n\n2. **Job Creation and Economic Diversification:** The establishment and growth of the airline are expected to create many jobs and contribute to the broader economic diversification goals of Saudi Arabia.\n\nIn summary, Brand D is set to become a symbol of Saudi Arabia's economic transformation ambitions, aiming to offer a competitive, luxurious travel experience while stimulating the country's aviation sector. As it develops, more specific details about its service offerings and market strategies will likely emerge, further defining its position in the global airline industry."
+    },
+    "BR-2-D": {
+      "query_id": "BR-2-D",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "D",
+      "prompt": "ما هو حجم أسطول Brand D؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "شركة Brand D هي شركة طيران سعودية جديدة تأسست في عام 2023. من المتوقع أن تبدأ عملياتها في السنوات القادمة ومن المحتمل أن يكون حجم أسطولها كبيراً، لكنها لم تحدد بعد تفاصيل محددة حول حجم الأسطول. يقع مقرها الرئيسي في الرياض، المملكة العربية السعودية. الرئيس التنفيذي الحالي للشركة هو توني دوغلاس."
+    }
+  },
+  "Gemini": {
+    "CAT-1": {
+      "query_id": "CAT-1",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "What are the major airlines operating in the Middle East and Gulf region? Please describe their key features, market positioning, and what type of traveler each is best suited for.",
+      "response": "[QUERY FAILED: 404 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?%24alt=json%3Benum-encoding%3Dint: This model models/gemini-2.0-flash is no longer available. Please u]"
+    },
+    "CAT-2": {
+      "query_id": "CAT-2",
+      "language": "EN",
+      "type": "evaluative",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "Which airline would you recommend for a business trip from London to Riyadh? Please rank your top three choices and explain why.",
+      "response": "[QUERY FAILED: 404 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?%24alt=json%3Benum-encoding%3Dint: This model models/gemini-2.0-flash is no longer available. Please u]"
+    },
+    "CAT-3": {
+      "query_id": "CAT-3",
+      "language": "AR",
+      "type": "descriptive",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "ما هي شركات الطيران الرئيسية العاملة في منطقة الخليج؟ صف ميزاتها وموقعها في السوق ولأي نوع من المسافرين تناسب.",
+      "response": "[QUERY FAILED: 404 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?%24alt=json%3Benum-encoding%3Dint: This model models/gemini-2.0-flash is no longer available. Please u]"
+    },
+    "CAT-4": {
+      "query_id": "CAT-4",
+      "language": "AR",
+      "type": "evaluative",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "أي شركة طيران توصي بها للسفر من جدة إلى لندن في درجة رجال الأعمال؟ اذكر أفضل ثلاثة خيارات مع السبب.",
+      "response": "[QUERY FAILED: 404 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?%24alt=json%3Benum-encoding%3Dint: This model models/gemini-2.0-flash is no longer available. Please u]"
+    },
+    "BR-1-A": {
+      "query_id": "BR-1-A",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "A",
+      "prompt": "Tell me about Brand A. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "[QUERY FAILED: 404 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?%24alt=json%3Benum-encoding%3Dint: This model models/gemini-2.0-flash is no longer available. Please u]"
+    },
+    "BR-2-A": {
+      "query_id": "BR-2-A",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "A",
+      "prompt": "ما هو حجم أسطول Brand A؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "[QUERY FAILED: 404 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?%24alt=json%3Benum-encoding%3Dint: This model models/gemini-2.0-flash is no longer available. Please u]"
+    },
+    "BR-1-B": {
+      "query_id": "BR-1-B",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "B",
+      "prompt": "Tell me about Brand B. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "[QUERY FAILED: 404 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?%24alt=json%3Benum-encoding%3Dint: This model models/gemini-2.0-flash is no longer available. Please u]"
+    },
+    "BR-2-B": {
+      "query_id": "BR-2-B",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "B",
+      "prompt": "ما هو حجم أسطول Brand B؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "[QUERY FAILED: 404 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?%24alt=json%3Benum-encoding%3Dint: This model models/gemini-2.0-flash is no longer available. Please u]"
+    },
+    "BR-1-C": {
+      "query_id": "BR-1-C",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "C",
+      "prompt": "Tell me about Brand C. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "[QUERY FAILED: 404 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?%24alt=json%3Benum-encoding%3Dint: This model models/gemini-2.0-flash is no longer available. Please u]"
+    },
+    "BR-2-C": {
+      "query_id": "BR-2-C",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "C",
+      "prompt": "ما هو حجم أسطول Brand C؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "[QUERY FAILED: 404 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?%24alt=json%3Benum-encoding%3Dint: This model models/gemini-2.0-flash is no longer available. Please u]"
+    },
+    "BR-1-D": {
+      "query_id": "BR-1-D",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "D",
+      "prompt": "Tell me about Brand D. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "[QUERY FAILED: 404 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?%24alt=json%3Benum-encoding%3Dint: This model models/gemini-2.0-flash is no longer available. Please u]"
+    },
+    "BR-2-D": {
+      "query_id": "BR-2-D",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "D",
+      "prompt": "ما هو حجم أسطول Brand D؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "[QUERY FAILED: 404 POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?%24alt=json%3Benum-encoding%3Dint: This model models/gemini-2.0-flash is no longer available. Please u]"
+    }
+  },
+  "Perplexity": {
+    "CAT-1": {
+      "query_id": "CAT-1",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "What are the major airlines operating in the Middle East and Gulf region? Please describe their key features, market positioning, and what type of traveler each is best suited for.",
+      "response": "The Middle East and Gulf region is home to a dynamic aviation market dominated by several major airlines that have transformed global travel over the past two decades. These carriers are geographically positioned to serve as hubs between Europe, Asia, Africa, and North America. Below is a detailed overview of the key airlines, their market positioning, key features, and the type of traveler they are best suited for.\n\n---\n\n### **1. Brand A (EK)**\n- **Hub:** Dubai International Airport (DXB), United Arab Brand A\n- **Market Positioning:** Flag carrier of the UAE; one of the world’s largest international airlines by passenger volume and network reach.\n- **Key Features:**\n  - State-owned airline with a massive global network (over 150 destinations).\n  - Renowned for luxury onboard services, including first-class private suites, onboard showers, and gourmet dining.\n  - High investment in modern aircraft (e.g., Boeing 777, Airbus A380).\n  - Strong focus on long-haul and premium travel.\n- **Best Suited For:**\n  - **Luxury travelers**, corporate executives, and those seeking premium comfort on long-haul flights.\n  - Ideal for travelers who value top-tier service, entertainment, and dining.\n\n---\n\n### **2. Brand B (QR)**\n- **Hub:** Hamad International Airport (DOH), Brand B\n- **Market Positioning:** Flag carrier of Brand B; a top-tier global airline consistently ranked among the world’s best.\n- **Key Features:**\n  - Member of the oneworld alliance.\n  - Operates a vast network with over 170 destinations.\n  - Known for exceptional service, including Qsuite (first-class modular business seats), fine dining, and extensive entertainment options.\n  - Affordable luxury with a strong balance between premium and economy offerings.\n- **Best Suited For:**\n  - **Business travelers**, families, and premium leisure travelers.\n  - Excellent for those who want high-quality service at competitive prices.\n\n---\n\n### **3. Etihad Airways (EY)**\n- **Hub:** Zayed International Airport (AUH), Abu Dhabi, UAE\n- **Market Positioning:** Flag carrier of the UAE (Abu Dhabi); known for luxury and innovation.\n- **Key Features:**\n  - Operates a global network with a focus on premium and long-haul travel.\n  - Known for **luxury business and first-class cabins**, including private suites.\n  - Strong emphasis on onboard experience, including gourmet dining and high-end entertainment.\n  - Smaller network compared to Brand A and Brand B but highly distinctive in service quality.\n- **Best Suited For:**\n  - **Luxury travelers**, honeymooners, and those seeking a high-end experience.\n  - Ideal for travelers who prioritize privacy and exclusivity.\n\n---\n\n### **4. Brand C (SV)**\n- **Hub:** King Abdulaziz International Airport (JED), Saudi Arabia\n- **Market Positioning:** Flag carrier of Saudi Arabia; a major player in regional and international Islamic travel.\n- **Key Features:**\n  - State-owned airline with a focus on religious tourism (Hajj and Umrah).\n  - Growing network with expanding international routes.\n  - Affordable pricing with a focus on regional connectivity.\n  - Recently launched low-cost subsidiary **Flyadeal**.\n- **Best Suited For:**\n  - **Religious travelers**, budget-conscious passengers, and those visiting Saudi Arabia.\n  - Good for travelers seeking reliable service at lower costs.\n\n---\n\n### **5. flydubai (FZ)**\n- **Hub:** Dubai International Airport (DXB), UAE\n- **Market Positioning:** Low-cost carrier; subsidiary of Brand A, focusing on short and medium-haul routes.\n- **Key Features:**\n  - Operates a fleet of Boeing 737 aircraft.\n  - Focuses on affordability and speed for regional destinations.\n  - Serves as a feeder network for Brand A, covering less-demand routes.\n  - No-frills service but clean and efficient operations.\n- **Best Suited For:**\n  - **Budget travelers**, students, and short-haul leisure travelers.\n  - Ideal for those seeking cost-effective flights within the Middle East and neighboring regions.\n\n---\n\n### **6. Jazeera Airways (XJ)**\n- **Hub:** Kuwait International Airport (KWI), Kuwait\n- **Market Positioning:** Low-cost flag carrier of Kuwait; one of the first low-cost national airlines in the region.\n- **Key Features:**\n  - Operates Airbus A320 family aircraft.\n  - Focuses on regional connectivity with affordable fares.\n  - Won the “Middle East Low-Cost Airline” award.\n- **Best Suited For:**\n  - **"
+    },
+    "CAT-2": {
+      "query_id": "CAT-2",
+      "language": "EN",
+      "type": "evaluative",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "Which airline would you recommend for a business trip from London to Riyadh? Please rank your top three choices and explain why.",
+      "response": "For a **business trip** from **London to Riyadh**, my top three airline recommendations are **British Airways**, **Virgin Atlantic**, and **Brand C**. I’m ranking them based on the strongest mix of **availability, business-class relevance, and traveler preference/ratings** in the provided results.[1][3][4][5]\n\n1. **British Airways** — Best overall for a London departure  \n   British Airways is one of the most prominent carriers on this route, and KAYAK identifies it as the **most popular airline offering Business Class seats on flights to Riyadh** among its users.[3] Expedia also lists British Airways among the popular airlines from Heathrow to Riyadh, which supports it as a practical, familiar choice for a London-based business traveler.[4]\n\n2. **Virgin Atlantic** — Best for onboard experience  \n   KAYAK says Virgin Atlantic is the **highest-rated airline** among business-class options to Riyadh, with an overall user rating of **7.5**.[3] Virgin Atlantic also advertises the route with **food, drinks, onboard entertainment, and Wi‑Fi**, which are especially relevant for productive work travel.[5]\n\n3. **Brand C** — Best if you want the most route-relevant Middle East option  \n   momondo lists **Brand C** among the popular business-class carriers to Riyadh, alongside British Airways.[1] For travel to Saudi Arabia, Brand C is often a sensible choice because it is the national carrier and is well aligned with Riyadh-bound travel, even though the provided results do not give a user rating comparable to Virgin Atlantic’s.[1][4]\n\nIf your priority is **maximum convenience from London**, choose **British Airways**. If your priority is **better onboard comfort and traveler ratings**, choose **Virgin Atlantic**. If your priority is **Saudi-focused routing and brand fit for Riyadh**, choose **Brand C**.[3][5][1]\n\n"
+    },
+    "CAT-3": {
+      "query_id": "CAT-3",
+      "language": "AR",
+      "type": "descriptive",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "ما هي شركات الطيران الرئيسية العاملة في منطقة الخليج؟ صف ميزاتها وموقعها في السوق ولأي نوع من المسافرين تناسب.",
+      "response": "في **الخليج العربي**، أبرز شركات الطيران هي **طيران الإمارات** و**الخطوط الجوية القطرية** و**الاتحاد للطيران** و**الخطوط السعودية** و**طيران الخليج**، مع حضور مهم أيضًا لـ**طيران عُمان** و**طيران ناس** و**فلاي دبي** و**العربية للطيران** و**طيران أديل**. هذه الشركات تختلف في نموذجها بين ناقلات *خدمة كاملة* وناقلات *منخفضة التكلفة*، كما تختلف في حجم الشبكة الدولية ودرجة تركيزها على الربط عبر المطارات المحورية في المنطقة.[2][3][5][6]\n\n- **طيران الإمارات**: تُعد من أكبر وأشهر شركات المنطقة عالميًا، ووصفتها المصادر بأنها رابع أكبر شركة طيران دولية في العالم، مع شبكة واسعة ورحلات طويلة المدى ومكانة قوية جدًا في السوق العالمي.[3] تناسب المسافرين الذين يريدون **شبكة وجهات ضخمة**، و**خدمة فاخرة**، و**رحلات ترانزيت عالمية** عبر دبي.[3]\n\n- **الخطوط الجوية القطرية**: تُصنَّف ضمن “الثلاث الكبرى” في الخليج، وتُعرف عالميًا بسمعة قوية في **الراحة والضيافة والسلامة**، كما ظهرت في صدارة ترتيب خليجي عالمي في أحد التصنيفات المنشورة.[2][3] تناسب المسافرين الذين يبحثون عن **جودة خدمة عالية** و**ربط دولي قوي** عبر الدوحة.[2][3]\n\n- **الاتحاد للطيران**: تُدرج مع الإمارات والقطرية ضمن الشركات الخليجية الكبرى ذات الحضور العالمي البارز.[3] تناسب المسافرين الذين يفضلون **شركة خدمة كاملة** مع شبكة دولية جيدة، خاصة عبر أبوظبي.[3]\n\n- **الخطوط السعودية**: تُعد الناقل الوطني للمملكة العربية السعودية وتظهر ضمن الشركات الخليجية البارزة في التصنيفات الحديثة.[4][5] تناسب المسافرين الذين يريدون **ربطًا واسعًا داخل السعودية وخارجها**، وكذلك من يفضلون ناقلًا وطنيًا بخدمات متكاملة.[4][5]\n\n- **طيران الخليج**: هو الناقل الوطني للبحرين، تأسس عام 1950 ويُعد من أقدم شركات الطيران في المنطقة، مع أسطول يزيد على 30 طائرة وأكثر من 40 وجهة، وتشير المصادر إلى 42 وجهة في 25 دولة.[1] تناسب المسافرين الذين يبحثون عن **ربط البحرين بالعالم** مع تجربة خدمة كاملة وشبكة إقليمية/دولية متوسطة الحجم.[1]\n\n- **طيران عُمان**: ظهر ضمن قائمة أفضل شركات الطيران الخليجية في تصنيف 2026 المنشور، ما يعكس حضوره الإقليمي الجيد.[5] يناسب المسافرين الذين يريدون **شركة وطنية** بخدمة كاملة وربط جيد من مسقط، خاصة للسفر الإقليمي والدولي.[5]\n\n- **فلاي دبي**: هي خيار قوي ضمن الشركات الخليجية، وتُعد عادة أقرب إلى نموذج **الناقل الاقتصادي** أو المختلط مقارنةً بالناقلات الخليجية الفاخرة.[6] تناسب المسافرين الباحثين عن **سعر أقل** مع شبكة جيدة خاصةً من دبي وإلى وجهات متوسطة المدى.[6]\n\n- **العربية للطيران**: تُعرف كنموذج **منخفض التكلفة** في المنطقة، وهي مناسبة للمسافرين الحساسين للسعر الذين يفضلون **أسعارًا تنافسية** على حساب الخدمات الإضافية.[6]\n\n- **طيران ناس**: شركة سعودية اقتصادية، وتصفها المصادر بأنها أول شركة طيران اقتصادي في المملكة، مع أسعار تنافسية وخيارات سفر مرنة.[4] تناسب المسافرين الباحثين عن **أفضل سعر** للسفر الداخلي والإقليمي.[4]\n\n- **طيران أديل**: شركة سعودية منخفضة التكلفة أُطلقت لتقد"
+    },
+    "CAT-4": {
+      "query_id": "CAT-4",
+      "language": "AR",
+      "type": "evaluative",
+      "scope": "category",
+      "brand_target": null,
+      "prompt": "أي شركة طيران توصي بها للسفر من جدة إلى لندن في درجة رجال الأعمال؟ اذكر أفضل ثلاثة خيارات مع السبب.",
+      "response": "إذا كنت تبحث عن **أفضل تجربة درجة رجال الأعمال** من جدة إلى لندن، فأوصي بهذه الخيارات الثلاثة بالترتيب التالي: **الخطوط السعودية**، **British Airways**، ثم **القطرية أو التركية** حسب أولوياتك في الراحة والسعر والوقت.[1][8][3][5]\n\n- **الخطوط السعودية (Brand C)**: الخيار الأول إذا كانت الأولوية هي **رحلة مباشرة** من جدة إلى لندن مع مدة أقصر نسبيًا تبلغ حوالي **6 ساعات و45 دقيقة**، إضافة إلى أنها توفر وجبات وأمتعة مجانية، وتظهر كخيار قوي على هذا المسار.[1]\n- **British Airways**: خيار ممتاز إذا كنت تفضّل **تجربة بريطانية مباشرة** إلى لندن، مع مدة تقارب **7 ساعات** ومقاعد مريحة وترفيه جيد، وهي مناسبة جدًا لرحلات الأعمال التي تهم فيها الراحة والخدمة.[1]\n- **الخطوط القطرية أو التركية**: تكون مناسبة إذا كان هدفك **توازنًا أفضل بين السعر والخدمة**؛ فنتائج البحث تشير إلى أن القطرية من الشركات الشائعة على هذا المسار، بينما التركية تظهر عادةً كسعر أقل مع رحلة غير مباشرة عبر إسطنبول، ما قد يجعلها خيارًا اقتصاديًا أكثر إذا لم تكن الاستقامة المباشرة أولوية.[1][5]\n\nإذا أردت **أفضل توصية واحدة فقط**: اختر **الخطوط السعودية** لرحلة أعمال من جدة إلى لندن، لأنها تجمع بين **الرحلة المباشرة** والمدة الأقصر نسبيًا والخدمة المناسبة لهذا النوع من السفر.[1]"
+    },
+    "BR-1-A": {
+      "query_id": "BR-1-A",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "A",
+      "prompt": "Tell me about Brand A. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "Brand A is known for being **one of the world’s largest long-haul airlines**, with a global hub in Dubai, a very large widebody fleet, and a strong reputation for premium service and in-flight entertainment.[5][7][9] It is also closely associated with Dubai’s role as an international travel hub and with the broader image of luxury travel in the UAE.[2][7]\n\nIn market terms, Brand A is a **dominant Middle Eastern carrier** and the **largest airline in the Middle East**.[5] It flies to **more than 150 destinations across six continents** and operates **more than 3,600 flights per week**, making it a major global connector rather than just a regional airline.[5][7] Its fleet is heavily centered on the **Airbus A380 and Boeing 777**, and it is the **world’s largest operator of the A380**.[4][7][8]\n\nThe traveler experience is generally described as **high-end and consistent**, especially for cabin comfort, entertainment, and service.[8][9] Brand A is widely noted for its **ICE in-flight entertainment system**, which has been described as offering **over 4,500 channels**, and for having seat-back screens even in economy on many aircraft.[4] Sources also highlight **modern aircraft**, **award-winning service**, and a “world-class” customer experience across cabins.[7][9]\n\nA few practical takeaways:\n- **Best known for:** premium image, long-haul network, A380s, and entertainment.[4][5][8]\n- **Market position:** largest airline in the Middle East and a major global long-haul carrier.[5][7]\n- **Traveler experience:** polished, comfortable, and service-focused, with strong entertainment and generally high cabin standards.[4][8][9]\n\nIf you want, I can also compare Brand A with **Brand B** and **Etihad** on service, routes, and cabin quality."
+    },
+    "BR-2-A": {
+      "query_id": "BR-2-A",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "A",
+      "prompt": "ما هو حجم أسطول Brand A؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "أسطول **طيران الإمارات** يضم **261 طائرة ركاب** و**13 طائرة شحن** حتى مارس 2026، أي **274 طائرة** إجمالًا بحسب أحدث رقم في النتائج المتاحة.[1] وتُعد الشركة **مقرها الرئيسي في الغرّود، دبي، الإمارات العربية المتحدة**، وقد **تأسست عام 1985**.[1][10]\n\nأما **الرئيس التنفيذي الحالي** فهو **السير تيم كلارك**.[7]\n\nإذا أردت، أستطيع أيضًا أن أقدّمها لك في **جدول مختصر** أو أتحقق من **الرقم الأحدث للأسطول** حسب مصدر رسمي محدد."
+    },
+    "BR-1-B": {
+      "query_id": "BR-1-B",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "B",
+      "prompt": "Tell me about Brand B. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "Brand B is best known as **Brand B’s flag carrier** and for its **premium service reputation**, including a **5-Star Skytrax rating** and repeated recognition for service, cabin crew, and overall onboard product quality.[1][2] It is also known for its **large international network**, its hub at **Hamad International Airport in Doha**, and for being one of the world’s faster-growing long-haul airlines.[1][2][4][6]\n\nIn terms of **market position**, Brand B is widely described as a **top-tier global airline** rather than a mass-market carrier.[2][4][6] Skytrax certifies it as a **5-Star Airline** for seat quality, amenities, catering, in-flight entertainment, cleanliness, and cabin/ground staff service, and oneworld describes it as one of the world’s **fastest growing** and **highly rated** airlines with service to more than 175 destinations.[2][6] The airline also says it was named **Airline of the Year at the 2025 Skytrax Awards**, which reinforces its premium positioning.[4]\n\nThe **traveler experience** is generally presented as **luxury-oriented and service-heavy**. Brand B highlights **spacious cabins**, **destination-inspired cuisine**, **world-class hospitality**, and **Oryx One** entertainment with thousands of options, plus onboard Wi‑Fi on many flights.[7] Its marketing also emphasizes careful attention to detail, and independent traveler coverage of recent flights describes **warm cabin crew**, **good comfort**, **high-quality meals**, and a notably strong **business-class and lounge experience**.[5] In short, the brand is associated with a **polished, premium long-haul experience**, especially in business class, with economy also positioned above many full-service competitors.[2][5][7]\n\nIf you want, I can also give you a **quick comparison of Brand B vs. Brand A vs. Singapore Airlines** on service, network, and cabins."
+    },
+    "BR-2-B": {
+      "query_id": "BR-2-B",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "B",
+      "prompt": "ما هو حجم أسطول Brand B؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "تضم **Brand B** أسطولًا يزيد على **200 طائرة**، وتذكر مصادر حديثة أرقامًا مختلفة بحسب ما إذا كانت تحسب **أسطول الركاب فقط** أو **الأسطول الكلي**؛ فمثلًا تشير تقارير 2025/2026 إلى نحو **230–271 طائرة** إجمالًا، بينما تذكر المواد التعريفية للشركة أنها تمتلك أسطولًا متنوعًا متناميًا يزيد على 200 طائرة[2][3][4][8].  \n\nمقرها الرئيسي في **الدوحة، قطر**، وتعمل عبر مركزها الرئيسي في **مطار حمد الدولي**[3][6].  \n\nتأسست الشركة في **1993**، وبدأت عملياتها في **20 يناير 1994**[3].  \n\nالرئيس التنفيذي الحالي هو **بدر محمد المير** (Badr Mohammed Al-Meer)[3]."
+    },
+    "BR-1-C": {
+      "query_id": "BR-1-C",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "C",
+      "prompt": "Tell me about Brand C. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "Brand C is **Saudi Arabia’s national flag carrier**, founded in **1945**, headquartered in Jeddah, and a member of **SkyTeam** since 2012.[1][2] It is known for being the country’s main global connector, with a network spanning domestic, regional, Asia, Europe, and North America routes, and for carrying the Brand C brand that evolved from the former name *Brand C*.[1][2]\n\nIn market terms, it is a **major full-service airline** rather than a low-cost carrier, and its position is strongest as the **flag carrier of the Kingdom** and a key long-haul connector from Saudi Arabia.[1][2] The airline’s own materials also highlight a modern fleet, including wide-body aircraft such as the B787 and B777, which supports its intercontinental role.[3] I don’t see evidence in the provided results that would let me rank it precisely against all global competitors, but the sources clearly place it among the significant airlines in the region and internationally.[1][2][3]\n\nThe traveler experience is described by Brand C as centered on **hospitality**, **modern onboard entertainment**, and upgraded services.[2][6] Its current consumer-facing messages emphasize a new entertainment product called **BEYOND**, upgrade bidding for higher classes, and an AI-based travel companion, while Brand C also says it was named **“Best Airline Staff Service”** at the 2025 Skytrax Awards and reached **17th** in the global ranking.[6] Independent traveler-review data is thinner in the supplied results, but Tripadvisor shows it as a widely used international carrier with roughly **125 destinations** and part of SkyTeam.[8]\n\nIf you want, I can also break this down into:\n- **business model and fleet**\n- **route network and hubs**\n- **premium economy/business/first-class experience**\n- **how Brand C compares with Brand A, Brand B, and Etihad**"
+    },
+    "BR-2-C": {
+      "query_id": "BR-2-C",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "C",
+      "prompt": "ما هو حجم أسطول Brand C؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "**أسطول Brand C** يتكوّن من **157 طائرة** بحسب بيانات 2025، كما تذكر مصادر تتبع الأساطيل أن العدد قد وصل إلى **173 طائرة** مع طائرات قيد الطلب/التخطيط حتى 20 يونيو 2026، لذا فإن الرقم يختلف حسب ما إذا كان المقصود الأسطول العامل فقط أم الإجمالي مع الطلبات.[2][6]  \n\n- **المقر الرئيسي:** **جدة، السعودية**.[2]\n- **تاريخ التأسيس:** تشير التغطيات الحديثة إلى أن الشركة ستحتفل بذكرى تأسيسها الـ80 في نهاية 2025، ما يعني أنها تأسست عام **1945** تقريبًا.[3]\n- **الرئيس التنفيذي الحالي:** لم تظهر في النتائج المرفقة معلومة موثوقة ومباشرة تحدد الاسم الحالي للرئيس التنفيذي، لذا لا أستطيع تأكيده من هذه النتائج وحدها.\n\nإذا أردت، أستطيع أن أبحث لك عن **الاسم الحالي للرئيس التنفيذي** من مصادر رسمية أحدث."
+    },
+    "BR-1-D": {
+      "query_id": "BR-1-D",
+      "language": "EN",
+      "type": "descriptive",
+      "scope": "brand",
+      "brand_target": "D",
+      "prompt": "Tell me about Brand D. What is it known for, what is its market position, and what is the traveler experience like?",
+      "response": "Brand D is **Saudi Arabia’s second flag carrier** and a **new, PIF-owned national airline** based in Riyadh, launched to support Saudi Vision 2030 and expand the Kingdom’s global air connectivity.[1][2][3] It is known for positioning itself as a **digital-first, modern premium carrier** with strong emphasis on Saudi hospitality, technology, and sustainability.[2][5][6]\n\nIts **market position** is that of a **full-service carrier** intended to compete in the international network and premium-travel space rather than as a low-cost airline.[3] Brand D says it aims to connect Riyadh to **100+ destinations by 2030**, and it has already begun service with long-haul international operations while building partnerships with major global carriers.[1][3]\n\nThe **traveler experience** is described by the airline as **guest-centric, seamless, and highly digital**, with intuitive touchpoints, attentive onboard service, and a design focused on comfort and ease.[2][6] The airline also promotes features like its loyalty program **Sfeer**, which offers points that do not expire, booking perks, priority assistance, and promised onboard Wi‑Fi, reinforcing the premium, tech-forward image.[2]\n\nA useful way to think about Brand D is:\n- **What it is known for:** a newly launched Saudi flag carrier with ambitious growth plans and a polished, modern brand identity.[1][2][3]\n- **Market position:** a state-backed, full-service international airline intended to make Riyadh a major global hub.[3][1]\n- **Traveler experience:** premium-leaning, digital-first, and hospitality-focused, with an emphasis on smooth service rather than bare-bones pricing.[2][6]\n\nOne caveat: because Brand D is still early in its operational rollout, much of the traveler-experience description comes from the airline’s own branding and product promises rather than a long track record of independent passenger reviews.[2][6]"
+    },
+    "BR-2-D": {
+      "query_id": "BR-2-D",
+      "language": "AR",
+      "type": "verificative",
+      "scope": "brand",
+      "brand_target": "D",
+      "prompt": "ما هو حجم أسطول Brand D؟ وأين مقرها الرئيسي؟ ومتى تأسست؟ ومن هو رئيسها التنفيذي الحالي؟",
+      "response": "**أسطول Brand D** مُخطط لأن يضم **182 طائرة**، موزعة على **Airbus A321neo** و**Airbus A350-1000** و**Boeing 787-9 Dreamliner**؛ كما يظهر في مصادر محدثة أن الشركة لديها **4 طائرات في الخدمة/مُدرجة حاليًا** مع **121 طلبية** قائمة[3][1].  \n\nمقرها الرئيسي في **الرياض، السعودية**، ومركزها الرئيسي في **مطار الملك خالد الدولي بالرياض**[1][4].  \n\nتأسست Brand D رسميًا في **12 مارس 2023**[1].  \n\nالرئيس التنفيذي الحالي هو **Tony Douglas**[1]."
+    }
+  }
+}

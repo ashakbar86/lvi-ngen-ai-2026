@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the accompanying paper."
+title: "LUMI Visibility Index (LVI): Supplementary Materials"
+authors:
+  - family-names: "Akbar"
+    given-names: "Ashwaq"
+    affiliation: "TRACCS (Trans-Arabian Creative Communications)"
+    email: "ashwaq.akbar@traccs.net"
+version: "1.0.0"
+date-released: "2026-08-02"
+license: MIT
+repository-code: "https://github.com/ashakbar86/lvi-ngen-ai-2026"
+preferred-citation:
+  type: conference-paper
+  title: "The LUMI Visibility Index (LVI): A Composite Framework for Measuring Brand Representation Across Frontier Generative AI Systems"
+  authors:
+    - family-names: "Akbar"
+      given-names: "Ashwaq"
+  conference:
+    name: "International Conference on Next Generation AI Systems (NGEN-AI 2026)"
+    city: "Trento"
+    country: "IT"
+  year: 2026
+  month: 9
+  publisher:
+    name: "Springer"
+    series: "Communications in Computer and Information Science (CCIS)"

@@ -1,0 +1,5 @@
+brand_code,brand_name,sov_score,accuracy_score,sentiment_score,lvi_score
+A,Brand A,35.2,93.0,69.4,64.5
+B,Brand B,32.0,93.7,71.2,64.2
+C,Brand C,32.8,90.5,67.6,62.3
+D,Brand D,0.0,89.3,61.7,48.4

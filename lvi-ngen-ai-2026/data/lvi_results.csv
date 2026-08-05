@@ -1,0 +1,13 @@
+brand_code,brand_name,engine,sov_score,accuracy_score,sentiment_score,lvi_score
+A,Brand A,Claude,37.3,92.1,64.4,63.2
+B,Brand B,Claude,32.3,95.0,70.6,64.5
+C,Brand C,Claude,30.3,87.8,67.1,60.4
+D,Brand D,Claude,0.0,93.3,55.0,47.2
+A,Brand A,ChatGPT,36.6,96.9,71.4,66.9
+B,Brand B,ChatGPT,42.0,95.4,73.1,68.9
+C,Brand C,ChatGPT,21.4,95.9,65.0,59.0
+D,Brand D,ChatGPT,0.0,94.5,65.0,51.1
+A,Brand A,Perplexity,31.7,90.1,72.5,63.5
+B,Brand B,Perplexity,21.6,90.8,70.0,59.3
+C,Brand C,Perplexity,46.6,87.9,70.8,67.5
+D,Brand D,Perplexity,0.0,80.0,65.0,46.8
