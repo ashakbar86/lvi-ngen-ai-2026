@@ -1,9 +1,0 @@
-engine,query_id,brand_code,haiku_mention_count,gpt4_mention_count,haiku_positional_weight,gpt4_positional_weight,haiku_accuracy,gpt4_accuracy,haiku_sentiment,gpt4_sentiment
-# PLACEHOLDER FILE — Ashwaq: replace this file with the cross_scorer_results.csv
-# you downloaded from Colab after running cross_scorer_check.py. The real file
-# has 24 rows of actual data. The correlations reported in the paper (Section 4.4)
-# were computed from that file:
-#   Mention count:      Pearson r = 0.923
-#   Positional weight:  Pearson r = 0.975
-#   Accuracy:           Pearson r = 0.068
-#   Sentiment:          Pearson r = 0.119
